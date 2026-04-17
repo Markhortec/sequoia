@@ -1,0 +1,97 @@
+/* <!-- header  css start --> */
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.header{
+    background-color: #242946;
+    padding: 20px 0;
+    border-bottom: 0.1px solid whitesmoke;
+}
+.logo{
+    align-content: center;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.menu{
+    align-content: center;
+    align-items: center;
+    padding-top: 15px;
+    padding-left: 50px;
+}
+.menu ul{
+    padding: 10px 0;
+ 
+}
+.menu ul li{
+    display: inline-block;
+    list-style: none;
+}
+.menu ul li a{
+margin: 3px;
+    text-decoration:none;
+    color: #FFFFFF;
+    font-size: 17px;
+    text-transform: uppercase;
+    line-height: 18px;
+    letter-spacing: 1px;
+    margin-left: 15px;
+}
+
+/* <!-- header  css end --> */
+/* <!-- section 1 css start --> */
+.section1{
+    padding: 100px 15px;
+    background-color: #242946;
+}
+.sec1heading h1{
+    color: #ffffff;
+    font-size: 48px;
+    line-height: 56px;
+    letter-spacing: -0.6px;
+}
+.sec1para p{
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 24px;
+}
+.sec1btn{
+    font-family: "Manrope", Sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 18px;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+    background-color: #f7bf5c;
+    border-radius: 30px 30px 30px 30px;
+    padding: 20px 40px 20px 40px;
+    border: none;
+}
+.sec1img img {
+    width: 75%;
+    right: -22%;
+    top: -6rem;
+    position: relative;
+}
+/* <!-- section 1 css end --> */
+/* <!-- section 2 css start --> */
+/* <!-- section 2 css end --> */
+/* <!-- section 3 css start --> */
+/* <!-- section 3 css end --> */
+/* <!-- section 4 css start --> */
+/* <!-- section 4 css end --> */
+/* <!-- section 5 css start --> */
+/* <!-- section 5 css end --> */
+/* <!-- section 6 css start --> */
+/* <!-- section 6 css end --> */
+/* <!-- section 7 css start --> */
+/* <!-- section 7 css end --> */
+/* <!-- section 8 css start --> */
+/* <!-- section 8 css end --> */
+/* <!-- section 9 css start --> */
+/* <!-- section 9 css end --> */
+/* <!-- section 10 css start --> */
+/* <!-- section 10 css end --> */
